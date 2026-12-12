@@ -1,4 +1,4 @@
-![Naziya, AI/ML and Backend Developer](banner.svg)
+![Naziya, AI/ML and Backend Developer](banner (2).svg)
 
 ## Hey all! ✨
 
